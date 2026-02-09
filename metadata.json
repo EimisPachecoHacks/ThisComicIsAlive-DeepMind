@@ -1,0 +1,7 @@
+{
+  "name": "ThisComicIsAlive Hack",
+  "description": "An AI-powered immersive comic book reader that brings static pages to life with scene detection, 3D parallax effects, and mood-based ambiance.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
